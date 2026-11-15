@@ -13,7 +13,6 @@ public class RopeCutInteraction : MonoBehaviour
 
     private void Update()
     {
-        // Check if the new Input System keyboard is active and 'E' was pressed
         if (playerInRange && !isCut && Keyboard.current != null && Keyboard.current.eKey.wasPressedThisFrame)
         {
             CutRope();

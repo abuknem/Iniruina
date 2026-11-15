@@ -34,13 +34,10 @@ public class ParallaxBackground : MonoBehaviour
 
     private void LateUpdate()
     {
-        // Calculate how far the camera moved since the last frame
         Vector3 deltaMovement = cameraTransform.position - lastCameraPosition;
 
-        // Move this parent object (and by extension, all its children) by the parallax multiplier
         transform.position += new Vector3(deltaMovement.x * parallaxEffectMultiplier, deltaMovement.y * parallaxEffectMultiplier, 0);
 
-        // Update the last camera position for the next frame
         lastCameraPosition = cameraTransform.position;
     }
 }
