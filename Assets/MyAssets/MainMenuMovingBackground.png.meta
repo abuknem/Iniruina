@@ -1,0 +1,665 @@
+fileFormatVersion: 2
+guid: 5247f4e81aae9594fbf4a6b9ee010825
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7496096815545777237
+    second: MainMenuMovingBackground_0
+  - first:
+      213: -6006422437756559504
+    second: MainMenuMovingBackground_1
+  - first:
+      213: -7852198432858032935
+    second: MainMenuMovingBackground_2
+  - first:
+      213: -3199786276417190929
+    second: MainMenuMovingBackground_3
+  - first:
+      213: 1084444939745647445
+    second: MainMenuMovingBackground_4
+  - first:
+      213: 2156656488509698683
+    second: MainMenuMovingBackground_5
+  - first:
+      213: 1497493879942206821
+    second: MainMenuMovingBackground_6
+  - first:
+      213: -4196137953196020912
+    second: MainMenuMovingBackground_7
+  - first:
+      213: 476179716477283477
+    second: MainMenuMovingBackground_8
+  - first:
+      213: -6145550698530598223
+    second: MainMenuMovingBackground_9
+  - first:
+      213: -5514539059704863323
+    second: MainMenuMovingBackground_10
+  - first:
+      213: 6129985400845031842
+    second: MainMenuMovingBackground_11
+  - first:
+      213: 7662586492638978943
+    second: MainMenuMovingBackground_12
+  - first:
+      213: -4332442011822260940
+    second: MainMenuMovingBackground_13
+  - first:
+      213: 3357779700746926222
+    second: MainMenuMovingBackground_14
+  - first:
+      213: 8438518311639764321
+    second: MainMenuMovingBackground_15
+  - first:
+      213: 5768414879772255108
+    second: MainMenuMovingBackground_16
+  - first:
+      213: 5504301652407173332
+    second: MainMenuMovingBackground_17
+  - first:
+      213: -3016282828698434033
+    second: MainMenuMovingBackground_18
+  - first:
+      213: -6524296936815524815
+    second: MainMenuMovingBackground_19
+  - first:
+      213: -1895229821734413574
+    second: MainMenuMovingBackground_20
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: MainMenuMovingBackground_0
+      rect:
+        serializedVersion: 2
+        x: 2565
+        y: 2244
+        width: 50
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55cfa84765c770860800000000000000
+      internalID: 7496096815545777237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainMenuMovingBackground_1
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 2088
+        width: 46
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07f9592cd96e4aca0800000000000000
+      internalID: -6006422437756559504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainMenuMovingBackground_2
+      rect:
+        serializedVersion: 2
+        x: 1441
+        y: 2107
+        width: 65
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d43e97c023670390800000000000000
+      internalID: -7852198432858032935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainMenuMovingBackground_3
+      rect:
+        serializedVersion: 2
+        x: 3217
+        y: 2079
+        width: 50
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe3cbf4b5531893d0800000000000000
+      internalID: -3199786276417190929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainMenuMovingBackground_4
+      rect:
+        serializedVersion: 2
+        x: 765
+        y: 1984
+        width: 63
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55b52045de8bc0f00800000000000000
+      internalID: 1084444939745647445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainMenuMovingBackground_5
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 1840
+        width: 46
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b72792c56abfded10800000000000000
+      internalID: 2156656488509698683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainMenuMovingBackground_6
+      rect:
+        serializedVersion: 2
+        x: 2085
+        y: 1694
+        width: 38
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 565d64fefba28c410800000000000000
+      internalID: 1497493879942206821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainMenuMovingBackground_7
+      rect:
+        serializedVersion: 2
+        x: 2641
+        y: 1672
+        width: 38
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05b673f73c254c5c0800000000000000
+      internalID: -4196137953196020912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainMenuMovingBackground_8
+      rect:
+        serializedVersion: 2
+        x: 1345
+        y: 1599
+        width: 38
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59cefd1edeabb9600800000000000000
+      internalID: 476179716477283477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainMenuMovingBackground_9
+      rect:
+        serializedVersion: 2
+        x: 861
+        y: 1515
+        width: 50
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b21ee0433e96baa0800000000000000
+      internalID: -6145550698530598223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainMenuMovingBackground_10
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 1260
+        width: 62
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a5664641fb6873b0800000000000000
+      internalID: -5514539059704863323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainMenuMovingBackground_11
+      rect:
+        serializedVersion: 2
+        x: 1997
+        y: 1231
+        width: 34
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a9d2b77e35121550800000000000000
+      internalID: 6129985400845031842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainMenuMovingBackground_12
+      rect:
+        serializedVersion: 2
+        x: 3081
+        y: 1224
+        width: 61
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f73e37221d9f65a60800000000000000
+      internalID: 7662586492638978943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainMenuMovingBackground_13
+      rect:
+        serializedVersion: 2
+        x: 1209
+        y: 1165
+        width: 50
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43dfa5bc1f210e3c0800000000000000
+      internalID: -4332442011822260940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainMenuMovingBackground_14
+      rect:
+        serializedVersion: 2
+        x: 1585
+        y: 988
+        width: 38
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e88b909f8da399e20800000000000000
+      internalID: 3357779700746926222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainMenuMovingBackground_15
+      rect:
+        serializedVersion: 2
+        x: 2433
+        y: 919
+        width: 71
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16dcaebf1b3ab1570800000000000000
+      internalID: 8438518311639764321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainMenuMovingBackground_16
+      rect:
+        serializedVersion: 2
+        x: 733
+        y: 824
+        width: 66
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48327e155c68d0050800000000000000
+      internalID: 5768414879772255108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainMenuMovingBackground_17
+      rect:
+        serializedVersion: 2
+        x: 1205
+        y: 500
+        width: 50
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d043589035336c40800000000000000
+      internalID: 5504301652407173332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainMenuMovingBackground_18
+      rect:
+        serializedVersion: 2
+        x: 3191
+        y: 526
+        width: 80
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f06c15d8fb20426d0800000000000000
+      internalID: -3016282828698434033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainMenuMovingBackground_19
+      rect:
+        serializedVersion: 2
+        x: 2197
+        y: 403
+        width: 69
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13401ffc08a0575a0800000000000000
+      internalID: -6524296936815524815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainMenuMovingBackground_20
+      rect:
+        serializedVersion: 2
+        x: 557
+        y: 279
+        width: 42
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afa1bcbb48ac2b5e0800000000000000
+      internalID: -1895229821734413574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      MainMenuMovingBackground_0: 7496096815545777237
+      MainMenuMovingBackground_1: -6006422437756559504
+      MainMenuMovingBackground_10: -5514539059704863323
+      MainMenuMovingBackground_11: 6129985400845031842
+      MainMenuMovingBackground_12: 7662586492638978943
+      MainMenuMovingBackground_13: -4332442011822260940
+      MainMenuMovingBackground_14: 3357779700746926222
+      MainMenuMovingBackground_15: 8438518311639764321
+      MainMenuMovingBackground_16: 5768414879772255108
+      MainMenuMovingBackground_17: 5504301652407173332
+      MainMenuMovingBackground_18: -3016282828698434033
+      MainMenuMovingBackground_19: -6524296936815524815
+      MainMenuMovingBackground_2: -7852198432858032935
+      MainMenuMovingBackground_20: -1895229821734413574
+      MainMenuMovingBackground_3: -3199786276417190929
+      MainMenuMovingBackground_4: 1084444939745647445
+      MainMenuMovingBackground_5: 2156656488509698683
+      MainMenuMovingBackground_6: 1497493879942206821
+      MainMenuMovingBackground_7: -4196137953196020912
+      MainMenuMovingBackground_8: 476179716477283477
+      MainMenuMovingBackground_9: -6145550698530598223
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
