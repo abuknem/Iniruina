@@ -7,6 +7,7 @@ public class Player : MonoBehaviour
     [SerializeField] private float jumpForce = 12f;
     [SerializeField] private float fallMultiplier = 2.5f;
     [SerializeField] private float lowJumpMultiplier = 2f;
+    [SerializeField] private float maxFallSpeed = 12f;
     [SerializeField] private LayerMask groundLayer;
     [SerializeField] private Transform groundCheck;
 
@@ -14,13 +15,13 @@ public class Player : MonoBehaviour
     private bool isGrounded;
     private bool isFacingRight = true;
 
+    Animator anim;
+
     void Start()
     {
         rb = GetComponent<Rigidbody2D>();
 
-        Vector3 scale = transform.localScale;
-        scale.x = -Mathf.Abs(scale.x);
-        transform.localScale = scale;
+        anim = GetComponentInChildren<Animator>();
     }
 
     void Update()
@@ -61,6 +62,17 @@ public class Player : MonoBehaviour
         {
             rb.linearVelocity += Vector2.up * Physics2D.gravity.y * (lowJumpMultiplier - 1) * Time.deltaTime;
         }
+
+        // ---- Animation ----
+        if (anim != null)
+        {
+            anim.SetBool("isRunning", moveX != 0);
+            anim.SetBool("isGrounded", isGrounded);
+
+            // 0 = just left the ground, ~0.5 = apex, 1 = falling fast
+            float jumpTime = Mathf.InverseLerp(jumpForce, -maxFallSpeed, rb.linearVelocity.y);
+            anim.SetFloat("JumpTime", jumpTime);
+        }
     }
 
     private void Flip()
@@ -69,5 +81,12 @@ public class Player : MonoBehaviour
         Vector3 scale = transform.localScale;
         scale.x *= -1;
         transform.localScale = scale;
+    }
+
+    void OnDrawGizmosSelected()
+    {
+        if (groundCheck == null) return;
+        Gizmos.color = Color.red;
+        Gizmos.DrawWireSphere(groundCheck.position, 0.2f);
     }
 }
