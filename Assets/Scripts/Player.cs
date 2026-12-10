@@ -15,6 +15,16 @@ public class Player : MonoBehaviour
     private bool isGrounded;
     private bool isFacingRight = true;
 
+    public AudioSource source;
+    public AudioClip[] stepClips;
+    public float stepInterval = 0.3f;
+    float timer;
+
+    public AudioClip jumpClip;
+    public AudioClip gaspClip;
+    public AudioClip landClip;
+    bool wasGrounded;
+
     Animator anim;
 
     void Start()
@@ -26,6 +36,26 @@ public class Player : MonoBehaviour
 
     void Update()
     {
+        if (isGrounded && !wasGrounded)
+        {
+            source.PlayOneShot(landClip);
+            source.PlayOneShot(gaspClip);
+        }
+        wasGrounded = isGrounded;
+
+        bool moving = Mathf.Abs(rb.linearVelocity.x) > 0.1f && isGrounded;
+
+        if (moving)
+        {
+            timer -= Time.deltaTime;
+            if (timer <= 0f)
+            {
+                source.PlayOneShot(stepClips[Random.Range(0, stepClips.Length)]);
+                timer = stepInterval;
+            }
+        }
+        else timer = 0f;
+
         float moveX = 0f;
 
         if (Keyboard.current != null)
