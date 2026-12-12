@@ -1,5 +1,6 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
+using UnityEngine.Serialization;
 
 public class Player : MonoBehaviour
 {
@@ -15,47 +16,50 @@ public class Player : MonoBehaviour
     private bool isGrounded;
     private bool isFacingRight = true;
 
+    [Header("Audio")]
     public AudioSource source;
     public AudioClip[] stepClips;
     public float stepInterval = 0.3f;
-    float timer;
-
     public AudioClip jumpClip;
-    public AudioClip gaspClip;
-    public AudioClip landClip;
-    bool wasGrounded;
+
+    [FormerlySerializedAs("gaspClip")]
+    public AudioClip landThudClip;      // plays on every landing
+
+    [FormerlySerializedAs("landClip")]
+    public AudioClip landVoiceClip;     // the gasp, only after a high jump
+
+    [FormerlySerializedAs("thudFallSpeed")]
+    public float voiceFallSpeed = 12f;  // how fast she must fall for the gasp to play
+
+    [Header("Idle cough")]
+    public AudioClip coughClip;
+    public float idleDelay = 5f;        // seconds standing still before the first cough
+    public float coughInterval = 10f;   // seconds between coughs after that
+
+    [Header("Volumes (0 = silent, 1 = full)")]
+    [Range(0f, 1f)] public float stepVolume = 0.5f;
+    [Range(0f, 1f)] public float jumpVolume = 0.6f;
+    [Range(0f, 1f)] public float landThudVolume = 0.5f;
+    [Range(0f, 1f)] public float landVoiceVolume = 0.6f;
+    [Range(0f, 1f)] public float coughVolume = 0.6f;
+
+    private float timer;
+    private float idleTimer;
+    private bool wasGrounded;
+    private float fallSpeed;
 
     Animator anim;
 
     void Start()
     {
         rb = GetComponent<Rigidbody2D>();
-
         anim = GetComponentInChildren<Animator>();
+        wasGrounded = true; // so no landing sound at game start
     }
 
     void Update()
     {
-        if (isGrounded && !wasGrounded)
-        {
-            source.PlayOneShot(landClip);
-            source.PlayOneShot(gaspClip);
-        }
-        wasGrounded = isGrounded;
-
-        bool moving = Mathf.Abs(rb.linearVelocity.x) > 0.1f && isGrounded;
-
-        if (moving)
-        {
-            timer -= Time.deltaTime;
-            if (timer <= 0f)
-            {
-                source.PlayOneShot(stepClips[Random.Range(0, stepClips.Length)]);
-                timer = stepInterval;
-            }
-        }
-        else timer = 0f;
-
+        // ---- Movement input ----
         float moveX = 0f;
 
         if (Keyboard.current != null)
@@ -77,11 +81,57 @@ public class Player : MonoBehaviour
             Flip();
         }
 
+        // ---- Ground check ----
         isGrounded = Physics2D.OverlapCircle(groundCheck.position, 0.2f, groundLayer);
 
+        // ---- Landing sounds ----
+        if (!isGrounded) fallSpeed = Mathf.Min(fallSpeed, rb.linearVelocity.y);
+
+        if (isGrounded && !wasGrounded)
+        {
+            // thud on every landing
+            source.PlayOneShot(landThudClip, landThudVolume);
+
+            // gasp only after a high jump
+            if (fallSpeed < -voiceFallSpeed)
+                source.PlayOneShot(landVoiceClip, landVoiceVolume);
+
+            fallSpeed = 0f;
+        }
+        wasGrounded = isGrounded;
+
+        // ---- Footsteps ----
+        bool moving = moveX != 0 && isGrounded;
+
+        if (moving)
+        {
+            timer -= Time.deltaTime;
+            if (timer <= 0f)
+            {
+                source.PlayOneShot(stepClips[Random.Range(0, stepClips.Length)], stepVolume);
+                timer = stepInterval;
+            }
+        }
+        else timer = 0f;
+
+        // ---- Idle cough ----
+        if (moveX == 0 && isGrounded)
+        {
+            idleTimer += Time.deltaTime;
+
+            if (idleTimer >= idleDelay)
+            {
+                if (coughClip != null) source.PlayOneShot(coughClip, coughVolume);
+                idleTimer = idleDelay - coughInterval; // next cough comes after coughInterval seconds
+            }
+        }
+        else idleTimer = 0f; // moved or jumped, start counting again
+
+        // ---- Jump ----
         if (Keyboard.current != null && Keyboard.current.spaceKey.wasPressedThisFrame && isGrounded)
         {
             rb.linearVelocity = new Vector2(rb.linearVelocity.x, jumpForce);
+            source.PlayOneShot(jumpClip, jumpVolume);
         }
 
         if (rb.linearVelocity.y < 0)
